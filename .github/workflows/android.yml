@@ -4,8 +4,7 @@ on:
   push:
     branches: [ "main" ]
   pull_request:
-    branches: [ "main" ]
-- name: Grant execute permission for gradlew
+    branches: [  name: Grant execute permission for gradlew
   run: chmod +x ./gradlew
 jobs:
   build:
